@@ -1,0 +1,50 @@
+{
+  "name": "Synthetic Explorer",
+  "goal": "Explore a new frontier",
+  "homeworld": "Synthetic Haven",
+  "class": "expert",
+  "partials": [],
+  "attributes": {
+    "method": "array",
+    "values": {
+      "str": 12,
+      "dex": 11,
+      "con": 14,
+      "int": 10,
+      "wis": 9,
+      "cha": 7
+    }
+  },
+  "background": {
+    "id": "scholar",
+    "method": "quick",
+    "free": "know",
+    "choices": [
+      "connect",
+      "administer"
+    ],
+    "rolls": []
+  },
+  "foci": [
+    {
+      "id": "alert",
+      "skill": "notice",
+      "background_approved": true
+    },
+    {
+      "id": "specialist",
+      "skill": "know",
+      "background_approved": true
+    }
+  ],
+  "psychic_skills": [],
+  "techniques": [],
+  "hobby": "work",
+  "replacements": [],
+  "hp_die": 4,
+  "equipment": {
+    "package": "civilian",
+    "credit_dice": [],
+    "purchases": []
+  }
+}

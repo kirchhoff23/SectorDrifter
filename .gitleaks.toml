@@ -1,0 +1,12 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "Exact synthetic NPC disclosure-test marker; not a credential"
+condition = "AND"
+regexTarget = "secret"
+paths = ['''(^|[\\/])tests[\\/]test_swn_phase4\.py$''']
+regexes = ['''^VAULT-SECRET-914$''']

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SectorDrifter"
+  short_description: "Play solo science-fiction sandbox campaigns"
+  default_prompt: "Use $sectordrifter to create a quick solo science-fiction hero and begin."

@@ -1,0 +1,385 @@
+{
+  "candidate": "0.1.0-rc.1",
+  "publisher": "Sector Drifter",
+  "files": [
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "bytes": 394,
+      "sha256": "e86d398c0a83159a99c46904a57d6e9d20d44be2931cadde2f1707742864f655"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "bytes": 2048,
+      "sha256": "3027c8dc4596ee97a907e1d389b4253cf43d034ec2c50d4727b50001dbe649ae"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 145,
+      "sha256": "2052a72511d86c298785a0f367be32a732845c27ed67329349ca747a0aaf13a9"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 657,
+      "sha256": "9a5b31a9d03f43980efc76b0db17bf1cad0fee805d6d2a3aeee0fad77b00f841"
+    },
+    {
+      "path": ".gitleaks.toml",
+      "bytes": 294,
+      "sha256": "3ab570a0bba2fccc03c94103c2e489b2d60c5a9b8485d55a77be3bd2ac7c379e"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 3254,
+      "sha256": "69c83cac0ec5ab0e358cdfd2549ee579abcdf62348381d7e686c1ff14a961668"
+    },
+    {
+      "path": "CONTENT_LICENSES.md",
+      "bytes": 4808,
+      "sha256": "09b8d23d8192567f9f9131a237709b80724f64ab830060ea66bb727f6282d358"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1262,
+      "sha256": "2658ccb0642484b294e4261d8f4c29c53b6a1db36724c5eee9275ba63db45e94"
+    },
+    {
+      "path": "CREDITS.md",
+      "bytes": 1938,
+      "sha256": "b5b8526d07dfcf47dc1bed68a9872917bcd8a593011e317aeb2f77bf64be0a34"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1070,
+      "sha256": "20b83afe287de113b6a4d0f97d104309be56183687bf8fc8acf7000cc4172e48"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 1093,
+      "sha256": "6e13230b40f97d58b8d17d1f16ae2fa7cb1d855d71c8f92b7f63b576802f1490"
+    },
+    {
+      "path": "PRIVACY.md",
+      "bytes": 2145,
+      "sha256": "4526859a2d0e39443aec6ac416b81c71306c411df5ddb542000149cba7ba0b81"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3579,
+      "sha256": "6e1b6d59046e3e20ade75cfafd8d174d0d8ca216550e44593008cc153af320f1"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 1286,
+      "sha256": "08b5925efd413da8e0a685878c280ed0f0242d70d97c203f5653cbec4de32077"
+    },
+    {
+      "path": "SUPPORT.md",
+      "bytes": 1091,
+      "sha256": "71d7413cd1e88a7eddd62fac4c37712b8e5d4c860ebf1039b2f70b4283b5b130"
+    },
+    {
+      "path": "TERMS.md",
+      "bytes": 1363,
+      "sha256": "51e9bdf785534e7d8d397c1b349aaa43b062aa144f8ebe0167d9d55be08b504f"
+    },
+    {
+      "path": "assets/sectordrifter-icon.png",
+      "bytes": 8873,
+      "sha256": "5a231c08c9a20b64c2cdbfb9f6176f60129111390dba39afbac7f80ef93a6b0e"
+    },
+    {
+      "path": "assets/sectordrifter-icon.svg",
+      "bytes": 441,
+      "sha256": "b92cd8484379baa2aa65bfbbf9daf6a6f466576a810b1f99101e252af464aa46"
+    },
+    {
+      "path": "docs/OPEN_COVERAGE.md",
+      "bytes": 4300,
+      "sha256": "fbd2178acf9db970654d60b9ed0939f08aeb57f45375766af126963d4a65f03d"
+    },
+    {
+      "path": "docs/PUBLICATION_REVIEW.md",
+      "bytes": 5420,
+      "sha256": "78a512907cd532c5f370a3173129b379a7466dcfbc2605deb4218b8436ab1f54"
+    },
+    {
+      "path": "docs/install-and-play.md",
+      "bytes": 5388,
+      "sha256": "3740c0036a0249bd07dac9efbd0ae69ad9dff7bd5ff809759753649dd7bfac50"
+    },
+    {
+      "path": "docs/swn-campaign-intelligence.md",
+      "bytes": 11302,
+      "sha256": "f2c8297daed59bd1f6fb141e3ad7220064c1c6063a2d6bd9743651ef7517e4d3"
+    },
+    {
+      "path": "docs/swn-character-reference.md",
+      "bytes": 13121,
+      "sha256": "e24db30b73ec64d9eb1fd4a77dd00760042707e475a23330f3e704a67af13533"
+    },
+    {
+      "path": "docs/swn-characters.md",
+      "bytes": 6554,
+      "sha256": "f8f3cceeac15d1ab49e9b4846b07e06435419210e0749717e5ca7658781e4921"
+    },
+    {
+      "path": "docs/swn-foundation.md",
+      "bytes": 5450,
+      "sha256": "ae60d7924414252a8bd044398f3a2ab48696db106b54be14087abe4f5ef4d149"
+    },
+    {
+      "path": "docs/swn-ground-play.md",
+      "bytes": 13648,
+      "sha256": "ddb3c5a05221a0ac0df50dfc02a9e676f5e949db6139d48fb2cc2a7e241f47be"
+    },
+    {
+      "path": "docs/swn-ground-preview.md",
+      "bytes": 2827,
+      "sha256": "5f79845694f811760f4180613f5cc82a792941023db0f8edf47b3cdb6a820ed3"
+    },
+    {
+      "path": "docs/swn-reliability.md",
+      "bytes": 5592,
+      "sha256": "339abe0027356f5c0f291b9ba0b7dbd03675acba183b051c7f58db53534887ff"
+    },
+    {
+      "path": "docs/swn-space.md",
+      "bytes": 23946,
+      "sha256": "1c6975b4fc93660674d6059f423a081bfd8069b70fa10e688708c6ce8886a28f"
+    },
+    {
+      "path": "plugin.json",
+      "bytes": 2246,
+      "sha256": "41db3912b0cef5fa2506649b28fa18d61ca75f793cccc841ebdf72acce2dff02"
+    },
+    {
+      "path": "release-policy.json",
+      "bytes": 19790,
+      "sha256": "387a3d6f1db8cf5e8f89b0b51ca25b272c6a4d0027c7df758926fe1c3fe37730"
+    },
+    {
+      "path": "scripts/campaign_memory.py",
+      "bytes": 47016,
+      "sha256": "0ca396aa6c24ce0647dbd1966c95e9fe5b83309e7813283e9edc752d2ed10616"
+    },
+    {
+      "path": "scripts/campaign_save.py",
+      "bytes": 56811,
+      "sha256": "268ae120a24cef5fe99d67e4f1ba8e67cee62c0b920d5ff37a61999b992f9fa9"
+    },
+    {
+      "path": "scripts/game_state.py",
+      "bytes": 81906,
+      "sha256": "2b60709c9c6e034f49a0550b94fee11ff5cd3596421516c57a62f386cba156bc"
+    },
+    {
+      "path": "scripts/package_plugin.py",
+      "bytes": 10843,
+      "sha256": "bca06895d1b8f2b1bcd27252c03f158bc455ddfc619308da4879b7b513c954e9"
+    },
+    {
+      "path": "scripts/swn/__init__.py",
+      "bytes": 76,
+      "sha256": "ec344945e918ed065c90537d8261514f039253fa3af793279d8e2d3018478ff9"
+    },
+    {
+      "path": "scripts/swn/character-data.json",
+      "bytes": 114408,
+      "sha256": "9de1a7c8daa146d55c94ecb00692270a06538b73cc4d10b60f713934574e4c11"
+    },
+    {
+      "path": "scripts/swn/character_commands.py",
+      "bytes": 8461,
+      "sha256": "c63b24fdbab3f0b40a4d4af671415821a0804c1a128bf185daa4bace69db3b36"
+    },
+    {
+      "path": "scripts/swn/characters.py",
+      "bytes": 32115,
+      "sha256": "a3957645020dfac1930e6d1b40929d9b4cd8d3a19f4f1bf44acac5282f6725fb"
+    },
+    {
+      "path": "scripts/swn/checks.py",
+      "bytes": 2351,
+      "sha256": "36bef89bf51ebb36bdf101d637ffd1346186481b281f4f858394e0a81cc7a582"
+    },
+    {
+      "path": "scripts/swn/faction_hooks.py",
+      "bytes": 9068,
+      "sha256": "f42a9fe8f348786837cfc063e921b7085c186705178da34fbc4acf8bdb41bf03"
+    },
+    {
+      "path": "scripts/swn/factions.py",
+      "bytes": 71013,
+      "sha256": "ba2723e774050f7f6053e8a7383c22e44dd9f865909d39c19915d50d14223e5f"
+    },
+    {
+      "path": "scripts/swn/ground.py",
+      "bytes": 9466,
+      "sha256": "3dae5a67b4aced5d22337251cb2524be31738975bcd9c09496281a476863bd83"
+    },
+    {
+      "path": "scripts/swn/play.py",
+      "bytes": 62391,
+      "sha256": "528af5100ab3a9e9eafba0f1824d8d70f08f0672ef33a11edb686b7067fff0e0"
+    },
+    {
+      "path": "scripts/swn/portable.py",
+      "bytes": 8354,
+      "sha256": "56ba5e4fbd8e72392ff2900e97198be81a260600733c37b77e6e34896b74c638"
+    },
+    {
+      "path": "scripts/swn/powers.py",
+      "bytes": 14872,
+      "sha256": "b10c6d945795f0d175f947d8bec8b02bda1e4dd0bd2eb17dc499fd79f3aeaa19"
+    },
+    {
+      "path": "scripts/swn/sectors.py",
+      "bytes": 7799,
+      "sha256": "5567fd154e32b4ce4ba9d8fd31a87a85cc29c27386e263744fb16077cc04550e"
+    },
+    {
+      "path": "scripts/swn/ship_combat.py",
+      "bytes": 40555,
+      "sha256": "a0fc48bc5c8a640bdb66cb1c6ece481a3e9301983bd2e3fd4c97feb6a354fcb5"
+    },
+    {
+      "path": "scripts/swn/ships.py",
+      "bytes": 19524,
+      "sha256": "df67967b9a271483c651279cc4cc77a6a5936c8908a5a80c0a1d3654d025b89d"
+    },
+    {
+      "path": "scripts/swn/space-data.json",
+      "bytes": 141674,
+      "sha256": "daa428fcf069d515516db231875284f8b82187c71b14902deda72f8dc41de3f5"
+    },
+    {
+      "path": "scripts/swn/space.py",
+      "bytes": 46513,
+      "sha256": "1e6804e514e298b20217e3a31948ce94d1195154aa91c60cb5307fea38280a90"
+    },
+    {
+      "path": "scripts/swn/state.py",
+      "bytes": 7903,
+      "sha256": "b9350dce04d7d88c3a2134ffe2c9e618cef979c006dffecf361fd92fbd9efb89"
+    },
+    {
+      "path": "scripts/swn/storage.py",
+      "bytes": 11811,
+      "sha256": "1551dc7a567569261bdc618c09423e6eafa63095ed054dbda8f51e0553d3aec7"
+    },
+    {
+      "path": "scripts/swn/story.py",
+      "bytes": 35020,
+      "sha256": "88b3e036ba3cad4d8219dce7c20513548bd28563cfc3b9cf2777e33c31278cfe"
+    },
+    {
+      "path": "scripts/swn/views.py",
+      "bytes": 14472,
+      "sha256": "505fd6449c4beb575b35187e345bcb5976ca04f73a0fba3fc04b3a3f702ce654"
+    },
+    {
+      "path": "scripts/swn_campaign.py",
+      "bytes": 6525,
+      "sha256": "b6b1a5eee8cc61319cfd3ea3cce6468e042348a4ebe5daaffea3d8edf095d6f0"
+    },
+    {
+      "path": "skills/sectordrifter/SKILL.md",
+      "bytes": 4699,
+      "sha256": "001d768f86657f655d94d06a1b6a2168d7cb4cf7f324d2cf547abaa1fb0efd9e"
+    },
+    {
+      "path": "skills/sectordrifter/agents/openai.yaml",
+      "bytes": 204,
+      "sha256": "3e97d9be5b10a7071144f3db7522a50d647b450e1d535b61a4e8b18c32a8163d"
+    },
+    {
+      "path": "submission/README.md",
+      "bytes": 2256,
+      "sha256": "c6056d80071399a6820b43826bc9a45e4a66771a9192dfbf6d64ff3bdb775d9a"
+    },
+    {
+      "path": "submission/github-release.md",
+      "bytes": 1517,
+      "sha256": "3b1b0dfe3c102008057aa627f8ad152386aea652679f10675e5d99785a5b1eb3"
+    },
+    {
+      "path": "submission/listing.md",
+      "bytes": 1470,
+      "sha256": "660f1127c73e58e835e5615bd6cde0e525d8860fddf5267d252942e431988b3b"
+    },
+    {
+      "path": "submission/test-cases.md",
+      "bytes": 2811,
+      "sha256": "438df35d15289f211df1b6311c6549c74cefa855c4174590114b9f71b2483891"
+    },
+    {
+      "path": "templates/swn-character-spec.json",
+      "bytes": 871,
+      "sha256": "6c03025d5e2207c6eda51238c7aaf7ea727411915b819940c556f5a68d06ebc5"
+    },
+    {
+      "path": "templates/swn-start.json",
+      "bytes": 1090,
+      "sha256": "bb5950d77f8f4aca77bd674257c3db471ab89d5e2d67433ee5adfd215f53eb55"
+    },
+    {
+      "path": "tests/conftest.py",
+      "bytes": 129,
+      "sha256": "4242d5b118d2074c45c1572aadedac84fc57ce41a4283b5b812ff13f0f9ca0b0"
+    },
+    {
+      "path": "tests/test_package_plugin.py",
+      "bytes": 2406,
+      "sha256": "20e175c4fafe0503dade898f7c0827668ad73793091bdea855d42cbb2d129319"
+    },
+    {
+      "path": "tests/test_swn_phase1.py",
+      "bytes": 18611,
+      "sha256": "e4cf75a9fbf1b586b35416d2dba7c2630660ab49175e5e776f6896db1a8ea374"
+    },
+    {
+      "path": "tests/test_swn_phase2.py",
+      "bytes": 23696,
+      "sha256": "58084f3dccafc66f2be59cfa11ebbd59b4dbd97ab5d5d8a17330a1f8897ae8e8"
+    },
+    {
+      "path": "tests/test_swn_phase3.py",
+      "bytes": 6159,
+      "sha256": "995f344fb67dc6bf805382fa2fe235c48d021319f1f3c9b5f04f4e54082e8ee2"
+    },
+    {
+      "path": "tests/test_swn_phase4.py",
+      "bytes": 25624,
+      "sha256": "b18dfddccdc0686fe45b61ed63b1379e80bfde711ddfdff520e30b3957853803"
+    },
+    {
+      "path": "tests/test_swn_phase5.py",
+      "bytes": 61721,
+      "sha256": "dd5e39ad3679cdeca62f4ae393699388db078e90088276532746e068400bf8a3"
+    },
+    {
+      "path": "tests/test_swn_phase6.py",
+      "bytes": 17855,
+      "sha256": "caacc5a1f0f257302551379d5941c5bb369a2bfd1c71acc9b9b22ede7f2c9259"
+    },
+    {
+      "path": "tests/test_swn_phase7.py",
+      "bytes": 3041,
+      "sha256": "81285b7c7675c3f1ad2c6f9e9b990c2c6559a0ded3437e629db3aa061d119ba4"
+    },
+    {
+      "path": "tests/test_swn_play.py",
+      "bytes": 45174,
+      "sha256": "37996a35bc61a48754de6dc4376bc0d497db375ea3e61a79b3a19f1cb5bd2a10"
+    }
+  ],
+  "source_tests": {
+    "tests": 1553,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "engine_data_templates_unchanged_since_tests": true
+  },
+  "scope": "Exact plugin runtime plus SWN/packaging tests and publication/development docs",
+  "excluded": "Upstream history/media/fantasy workflows, source-table generators, private local evidence"
+}

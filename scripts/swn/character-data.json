@@ -1,0 +1,3417 @@
+{
+  "schema_version": 1,
+  "ruleset_id": "swn-revised-free",
+  "ruleset_version": "revised-free-2017",
+  "attributes": [
+    "str",
+    "dex",
+    "con",
+    "int",
+    "wis",
+    "cha"
+  ],
+  "skills": [
+    "administer",
+    "connect",
+    "exert",
+    "fix",
+    "heal",
+    "know",
+    "lead",
+    "notice",
+    "perform",
+    "pilot",
+    "program",
+    "punch",
+    "shoot",
+    "sneak",
+    "stab",
+    "survive",
+    "talk",
+    "trade",
+    "work"
+  ],
+  "psychic_skills": [
+    "biopsionics",
+    "metapsionics",
+    "precognition",
+    "telekinesis",
+    "telepathy",
+    "teleportation"
+  ],
+  "backgrounds": {
+    "barbarian": {
+      "free": "survive",
+      "quick": [
+        "notice",
+        "combat"
+      ],
+      "learning": [
+        "combat",
+        "connect",
+        "exert",
+        "lead",
+        "notice",
+        "punch",
+        "sneak",
+        "survive"
+      ],
+      "growth": [
+        "stat",
+        "physical",
+        "physical",
+        "mental",
+        "exert",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 10,
+        "pdf_page": 14,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "clergy": {
+      "free": "talk",
+      "quick": [
+        "perform",
+        "know"
+      ],
+      "learning": [
+        "administer",
+        "connect",
+        "know",
+        "lead",
+        "notice",
+        "perform",
+        "talk",
+        "talk"
+      ],
+      "growth": [
+        "stat",
+        "mental",
+        "physical",
+        "mental",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 10,
+        "pdf_page": 14,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "courtesan": {
+      "free": "perform",
+      "quick": [
+        "notice",
+        "connect"
+      ],
+      "learning": [
+        "combat",
+        "connect",
+        "exert",
+        "notice",
+        "perform",
+        "survive",
+        "talk",
+        "trade"
+      ],
+      "growth": [
+        "stat",
+        "mental",
+        "mental",
+        "physical",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 11,
+        "pdf_page": 15,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "criminal": {
+      "free": "sneak",
+      "quick": [
+        "connect",
+        "talk"
+      ],
+      "learning": [
+        "administer",
+        "combat",
+        "connect",
+        "notice",
+        "program",
+        "sneak",
+        "talk",
+        "trade"
+      ],
+      "growth": [
+        "stat",
+        "mental",
+        "physical",
+        "mental",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 11,
+        "pdf_page": 15,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "dilettante": {
+      "free": "connect",
+      "quick": [
+        "know",
+        "talk"
+      ],
+      "learning": [
+        "any",
+        "any",
+        "connect",
+        "know",
+        "perform",
+        "pilot",
+        "talk",
+        "trade"
+      ],
+      "growth": [
+        "stat",
+        "stat",
+        "stat",
+        "stat",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 11,
+        "pdf_page": 15,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "entertainer": {
+      "free": "perform",
+      "quick": [
+        "talk",
+        "connect"
+      ],
+      "learning": [
+        "combat",
+        "connect",
+        "exert",
+        "notice",
+        "perform",
+        "perform",
+        "sneak",
+        "talk"
+      ],
+      "growth": [
+        "stat",
+        "mental",
+        "mental",
+        "physical",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 11,
+        "pdf_page": 15,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "merchant": {
+      "free": "trade",
+      "quick": [
+        "talk",
+        "connect"
+      ],
+      "learning": [
+        "administer",
+        "combat",
+        "connect",
+        "fix",
+        "know",
+        "notice",
+        "trade",
+        "talk"
+      ],
+      "growth": [
+        "stat",
+        "mental",
+        "mental",
+        "mental",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 12,
+        "pdf_page": 16,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "noble": {
+      "free": "lead",
+      "quick": [
+        "connect",
+        "administer"
+      ],
+      "learning": [
+        "administer",
+        "combat",
+        "connect",
+        "know",
+        "lead",
+        "notice",
+        "pilot",
+        "talk"
+      ],
+      "growth": [
+        "stat",
+        "mental",
+        "mental",
+        "mental",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 12,
+        "pdf_page": 16,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "official": {
+      "free": "administer",
+      "quick": [
+        "talk",
+        "connect"
+      ],
+      "learning": [
+        "administer",
+        "any",
+        "connect",
+        "know",
+        "lead",
+        "notice",
+        "talk",
+        "trade"
+      ],
+      "growth": [
+        "stat",
+        "mental",
+        "mental",
+        "mental",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 12,
+        "pdf_page": 16,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "peasant": {
+      "free": "exert",
+      "quick": [
+        "sneak",
+        "survive"
+      ],
+      "learning": [
+        "connect",
+        "exert",
+        "fix",
+        "notice",
+        "sneak",
+        "survive",
+        "trade",
+        "work"
+      ],
+      "growth": [
+        "stat",
+        "physical",
+        "physical",
+        "physical",
+        "exert",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 12,
+        "pdf_page": 16,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "physician": {
+      "free": "heal",
+      "quick": [
+        "know",
+        "notice"
+      ],
+      "learning": [
+        "administer",
+        "connect",
+        "fix",
+        "heal",
+        "know",
+        "notice",
+        "talk",
+        "trade"
+      ],
+      "growth": [
+        "stat",
+        "physical",
+        "mental",
+        "mental",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 13,
+        "pdf_page": 17,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "pilot": {
+      "free": "pilot",
+      "quick": [
+        "fix",
+        "shoot|trade"
+      ],
+      "learning": [
+        "connect",
+        "exert",
+        "fix",
+        "notice",
+        "pilot",
+        "pilot",
+        "shoot",
+        "trade"
+      ],
+      "growth": [
+        "stat",
+        "physical",
+        "physical",
+        "mental",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 13,
+        "pdf_page": 17,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "politician": {
+      "free": "talk",
+      "quick": [
+        "lead",
+        "connect"
+      ],
+      "learning": [
+        "administer",
+        "connect",
+        "connect",
+        "lead",
+        "notice",
+        "perform",
+        "talk",
+        "talk"
+      ],
+      "growth": [
+        "stat",
+        "mental",
+        "mental",
+        "mental",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 14,
+        "pdf_page": 18,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "scholar": {
+      "free": "know",
+      "quick": [
+        "connect",
+        "administer"
+      ],
+      "learning": [
+        "administer",
+        "connect",
+        "fix",
+        "know",
+        "notice",
+        "perform",
+        "program",
+        "talk"
+      ],
+      "growth": [
+        "stat",
+        "mental",
+        "mental",
+        "mental",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 14,
+        "pdf_page": 18,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "soldier": {
+      "free": "combat",
+      "quick": [
+        "exert",
+        "survive"
+      ],
+      "learning": [
+        "administer",
+        "combat",
+        "exert",
+        "fix",
+        "lead",
+        "notice",
+        "sneak",
+        "survive"
+      ],
+      "growth": [
+        "stat",
+        "physical",
+        "physical",
+        "physical",
+        "exert",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 14,
+        "pdf_page": 18,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "spacer": {
+      "free": "fix",
+      "quick": [
+        "pilot",
+        "program"
+      ],
+      "learning": [
+        "administer",
+        "connect",
+        "exert",
+        "fix",
+        "know",
+        "pilot",
+        "program",
+        "talk"
+      ],
+      "growth": [
+        "stat",
+        "physical",
+        "physical",
+        "mental",
+        "exert",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 14,
+        "pdf_page": 18,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "technician": {
+      "free": "fix",
+      "quick": [
+        "exert",
+        "notice"
+      ],
+      "learning": [
+        "administer",
+        "connect",
+        "exert",
+        "fix",
+        "fix",
+        "know",
+        "notice",
+        "pilot"
+      ],
+      "growth": [
+        "stat",
+        "physical",
+        "mental",
+        "mental",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 15,
+        "pdf_page": 19,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "thug": {
+      "free": "combat",
+      "quick": [
+        "talk",
+        "connect"
+      ],
+      "learning": [
+        "combat",
+        "connect",
+        "exert",
+        "notice",
+        "sneak",
+        "stab|shoot",
+        "survive",
+        "talk"
+      ],
+      "growth": [
+        "stat",
+        "mental",
+        "physical",
+        "physical",
+        "connect",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 15,
+        "pdf_page": 19,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "vagabond": {
+      "free": "survive",
+      "quick": [
+        "sneak",
+        "notice"
+      ],
+      "learning": [
+        "combat",
+        "connect",
+        "notice",
+        "perform",
+        "pilot",
+        "sneak",
+        "survive",
+        "work"
+      ],
+      "growth": [
+        "stat",
+        "physical",
+        "physical",
+        "mental",
+        "exert",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 15,
+        "pdf_page": 19,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "worker": {
+      "free": "work",
+      "quick": [
+        "connect",
+        "exert"
+      ],
+      "learning": [
+        "administer",
+        "any",
+        "connect",
+        "exert",
+        "fix",
+        "pilot",
+        "program",
+        "work"
+      ],
+      "growth": [
+        "stat",
+        "stat",
+        "stat",
+        "stat",
+        "exert",
+        "any"
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 15,
+        "pdf_page": 19,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    }
+  },
+  "foci": {
+    "alert": {
+      "kind": "combat",
+      "bonus": "notice",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 20,
+        "pdf_page": 24,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "armsman": {
+      "kind": "combat",
+      "bonus": "stab",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 20,
+        "pdf_page": 24,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "assassin": {
+      "kind": "combat",
+      "bonus": "sneak",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 20,
+        "pdf_page": 24,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "authority": {
+      "kind": "noncombat",
+      "bonus": "lead",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 20,
+        "pdf_page": 24,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "close-combatant": {
+      "kind": "combat",
+      "bonus": "combat",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 20,
+        "pdf_page": 24,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "connected": {
+      "kind": "noncombat",
+      "bonus": "connect",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 20,
+        "pdf_page": 24,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "die-hard": {
+      "kind": "combat",
+      "bonus": null,
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 21,
+        "pdf_page": 25,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "diplomat": {
+      "kind": "noncombat",
+      "bonus": "talk",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 21,
+        "pdf_page": 25,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "gunslinger": {
+      "kind": "combat",
+      "bonus": "shoot",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 21,
+        "pdf_page": 25,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "hacker": {
+      "kind": "noncombat",
+      "bonus": "program",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 21,
+        "pdf_page": 25,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "healer": {
+      "kind": "noncombat",
+      "bonus": "heal",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 21,
+        "pdf_page": 25,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "henchkeeper": {
+      "kind": "noncombat",
+      "bonus": "lead",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 21,
+        "pdf_page": 25,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "ironhide": {
+      "kind": "combat",
+      "bonus": null,
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 22,
+        "pdf_page": 26,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "psychic-training": {
+      "kind": "psychic",
+      "bonus": "psychic",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 22,
+        "pdf_page": 26,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "savage-fray": {
+      "kind": "combat",
+      "bonus": "stab",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 22,
+        "pdf_page": 26,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "shocking-assault": {
+      "kind": "combat",
+      "bonus": "punch|stab",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 22,
+        "pdf_page": 26,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "sniper": {
+      "kind": "combat",
+      "bonus": "shoot",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 22,
+        "pdf_page": 26,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "specialist": {
+      "kind": "noncombat",
+      "bonus": "noncombat",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 22,
+        "pdf_page": 26,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "star-captain": {
+      "kind": "combat",
+      "bonus": "lead",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 22,
+        "pdf_page": 26,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "starfarer": {
+      "kind": "noncombat",
+      "bonus": "pilot",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 22,
+        "pdf_page": 26,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "tinker": {
+      "kind": "noncombat",
+      "bonus": "fix",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 23,
+        "pdf_page": 27,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "unarmed-combatant": {
+      "kind": "combat",
+      "bonus": "punch",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 23,
+        "pdf_page": 27,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "wanderer": {
+      "kind": "noncombat",
+      "bonus": "survive",
+      "max_level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 23,
+        "pdf_page": 27,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    }
+  },
+  "equipment": {
+    "hide-armor": {
+      "price": 10,
+      "enc": 1,
+      "kind": "armor",
+      "ac": 13,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 65,
+        "pdf_page": 69,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "primitive-cuirass": {
+      "price": 50,
+      "enc": 1,
+      "kind": "armor",
+      "ac": 15,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 65,
+        "pdf_page": 69,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "full-plate": {
+      "price": 100,
+      "enc": 2,
+      "kind": "armor",
+      "ac": 17,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 65,
+        "pdf_page": 69,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "armored-undersuit": {
+      "price": 600,
+      "enc": 0,
+      "kind": "armor",
+      "ac": 13,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 65,
+        "pdf_page": 69,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "secure-clothing": {
+      "price": 300,
+      "enc": 1,
+      "kind": "armor",
+      "ac": 13,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 65,
+        "pdf_page": 69,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "armored-vacc-suit": {
+      "price": 400,
+      "enc": 2,
+      "kind": "armor",
+      "ac": 13,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 65,
+        "pdf_page": 69,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "security-armor": {
+      "price": 700,
+      "enc": 1,
+      "kind": "armor",
+      "ac": 14,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 65,
+        "pdf_page": 69,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "woven-body-armor": {
+      "price": 400,
+      "enc": 2,
+      "kind": "armor",
+      "ac": 15,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 65,
+        "pdf_page": 69,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "combat-field-uniform": {
+      "price": 1000,
+      "enc": 1,
+      "kind": "armor",
+      "ac": 16,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 65,
+        "pdf_page": 69,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "primitive-shield": {
+      "price": 10,
+      "enc": 2,
+      "kind": "shield",
+      "ac": 13,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 65,
+        "pdf_page": 69,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "small-primitive": {
+      "price": 0,
+      "enc": 1,
+      "kind": "weapon",
+      "skill": "stab",
+      "damage": "1d4",
+      "damage_bonus": 0,
+      "attributes": [
+        "str",
+        "dex"
+      ],
+      "accuracy": 0,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 68,
+        "pdf_page": 72,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "medium-primitive": {
+      "price": 20,
+      "enc": 1,
+      "kind": "weapon",
+      "skill": "stab",
+      "damage": "1d6",
+      "damage_bonus": 1,
+      "attributes": [
+        "str",
+        "dex"
+      ],
+      "accuracy": 0,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 68,
+        "pdf_page": 72,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "large-primitive": {
+      "price": 30,
+      "enc": 2,
+      "kind": "weapon",
+      "skill": "stab",
+      "damage": "1d8",
+      "damage_bonus": 1,
+      "attributes": [
+        "str"
+      ],
+      "accuracy": 0,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 68,
+        "pdf_page": 72,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "small-advanced": {
+      "price": 40,
+      "enc": 1,
+      "kind": "weapon",
+      "skill": "stab",
+      "damage": "1d6",
+      "damage_bonus": 0,
+      "attributes": [
+        "str",
+        "dex"
+      ],
+      "accuracy": 0,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 68,
+        "pdf_page": 72,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "medium-advanced": {
+      "price": 60,
+      "enc": 1,
+      "kind": "weapon",
+      "skill": "stab",
+      "damage": "1d8",
+      "damage_bonus": 1,
+      "attributes": [
+        "str",
+        "dex"
+      ],
+      "accuracy": 0,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 68,
+        "pdf_page": 72,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "large-advanced": {
+      "price": 80,
+      "enc": 2,
+      "kind": "weapon",
+      "skill": "stab",
+      "damage": "1d10",
+      "damage_bonus": 1,
+      "attributes": [
+        "str"
+      ],
+      "accuracy": 0,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 68,
+        "pdf_page": 72,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "stun-baton": {
+      "price": 50,
+      "enc": 1,
+      "kind": "weapon",
+      "skill": "stab",
+      "damage": "1d8",
+      "damage_bonus": 0,
+      "attributes": [
+        "str",
+        "dex"
+      ],
+      "accuracy": 0,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 68,
+        "pdf_page": 72,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "revolver": {
+      "price": 50,
+      "enc": 1,
+      "kind": "weapon",
+      "skill": "shoot",
+      "damage": "1d8",
+      "damage_bonus": 0,
+      "attributes": [
+        "dex"
+      ],
+      "accuracy": 0,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 67,
+        "pdf_page": 71,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "rifle": {
+      "price": 75,
+      "enc": 2,
+      "kind": "weapon",
+      "skill": "shoot",
+      "damage": "1d10",
+      "damage_bonus": 2,
+      "attributes": [
+        "dex"
+      ],
+      "accuracy": 0,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 67,
+        "pdf_page": 71,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "combat-rifle": {
+      "price": 300,
+      "enc": 2,
+      "kind": "weapon",
+      "skill": "shoot",
+      "damage": "1d12",
+      "damage_bonus": 0,
+      "attributes": [
+        "dex"
+      ],
+      "accuracy": 0,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 67,
+        "pdf_page": 71,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "laser-pistol": {
+      "price": 200,
+      "enc": 1,
+      "kind": "weapon",
+      "skill": "shoot",
+      "damage": "1d6",
+      "damage_bonus": 0,
+      "attributes": [
+        "dex"
+      ],
+      "accuracy": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 67,
+        "pdf_page": 71,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "laser-rifle": {
+      "price": 300,
+      "enc": 2,
+      "kind": "weapon",
+      "skill": "shoot",
+      "damage": "1d10",
+      "damage_bonus": 0,
+      "attributes": [
+        "dex"
+      ],
+      "accuracy": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 67,
+        "pdf_page": 71,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "compad": {
+      "price": 100,
+      "enc": 0,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "dataslab": {
+      "price": 300,
+      "enc": 1,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "line-shunt": {
+      "price": 100,
+      "enc": 0,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "ammo-20": {
+      "price": 10,
+      "enc": 1,
+      "bundle": 3,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "cell-a": {
+      "price": 10,
+      "enc": 1,
+      "bundle": 6,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "cell-b": {
+      "price": 100,
+      "enc": 1,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "bioscanner": {
+      "price": 300,
+      "enc": 1,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "lazarus-patch": {
+      "price": 30,
+      "enc": 1,
+      "bundle": 3,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "medkit": {
+      "price": 100,
+      "enc": 2,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "metatool": {
+      "price": 200,
+      "enc": 1,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "spare-parts": {
+      "price": 50,
+      "enc": 1,
+      "bundle": 3,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "postech-toolkit": {
+      "price": 300,
+      "enc": 3,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "backpack": {
+      "price": 5,
+      "enc": 1,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "backpack-tl4": {
+      "price": 50,
+      "enc": 0,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "binoculars": {
+      "price": 20,
+      "enc": 1,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "climbing-harness": {
+      "price": 50,
+      "enc": 1,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "low-light-goggles": {
+      "price": 200,
+      "enc": 1,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "rations": {
+      "price": 5,
+      "enc": 1,
+      "bundle": 3,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "rope-20": {
+      "price": 4,
+      "enc": 2,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "survey-scanner": {
+      "price": 250,
+      "enc": 1,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "survival-kit": {
+      "price": 60,
+      "enc": 1,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "lift": {
+      "price": 50,
+      "enc": 0,
+      "bundle": 1,
+      "kind": "gear",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 70,
+        "pdf_page": 74,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    }
+  },
+  "packages": {
+    "civilian": {
+      "credits": 700,
+      "items": [
+        {
+          "item": "secure-clothing",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "compad",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        }
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 25,
+        "pdf_page": 29,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "gunslinger": {
+      "credits": 100,
+      "items": [
+        {
+          "item": "laser-pistol",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "armored-undersuit",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "small-advanced",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "cell-a",
+          "quantity": 8,
+          "location": "stowed",
+          "bundled": true
+        },
+        {
+          "item": "backpack",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "compad",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        }
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 25,
+        "pdf_page": 29,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "soldier": {
+      "credits": 100,
+      "items": [
+        {
+          "item": "combat-rifle",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "woven-body-armor",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "small-primitive",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "ammo-20",
+          "quantity": 4,
+          "location": "stowed",
+          "bundled": true
+        },
+        {
+          "item": "backpack",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "compad",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        }
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 25,
+        "pdf_page": 29,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "scout": {
+      "credits": 25,
+      "items": [
+        {
+          "item": "laser-rifle",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "armored-vacc-suit",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "small-primitive",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "survey-scanner",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "survival-kit",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "binoculars",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "cell-a",
+          "quantity": 8,
+          "location": "stowed",
+          "bundled": true
+        },
+        {
+          "item": "backpack",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "compad",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        }
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 25,
+        "pdf_page": 29,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "medic": {
+      "credits": 25,
+      "items": [
+        {
+          "item": "laser-pistol",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "secure-clothing",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "lazarus-patch",
+          "quantity": 4,
+          "location": "stowed",
+          "bundled": true
+        },
+        {
+          "item": "lift",
+          "quantity": 2,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "backpack",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "medkit",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "compad",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "bioscanner",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        }
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 25,
+        "pdf_page": 29,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "technician": {
+      "credits": 200,
+      "items": [
+        {
+          "item": "laser-pistol",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "armored-undersuit",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "small-advanced",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "postech-toolkit",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "spare-parts",
+          "quantity": 6,
+          "location": "stowed",
+          "bundled": true
+        },
+        {
+          "item": "cell-a",
+          "quantity": 4,
+          "location": "stowed",
+          "bundled": true
+        },
+        {
+          "item": "backpack",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "dataslab",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "metatool",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        }
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 25,
+        "pdf_page": 29,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "barbarian": {
+      "credits": 500,
+      "items": [
+        {
+          "item": "medium-primitive",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "hide-armor",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "primitive-shield",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "small-primitive",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "backpack",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "rations",
+          "quantity": 7,
+          "location": "stowed",
+          "bundled": true
+        },
+        {
+          "item": "rope-20",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        }
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 25,
+        "pdf_page": 29,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "blade": {
+      "credits": 50,
+      "items": [
+        {
+          "item": "medium-advanced",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "woven-body-armor",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "secure-clothing",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "small-advanced",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "backpack",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "compad",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "lazarus-patch",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": true
+        }
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 25,
+        "pdf_page": 29,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "thief": {
+      "credits": 25,
+      "items": [
+        {
+          "item": "laser-pistol",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "armored-undersuit",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "small-advanced",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "climbing-harness",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "low-light-goggles",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "cell-a",
+          "quantity": 2,
+          "location": "stowed",
+          "bundled": true
+        },
+        {
+          "item": "backpack",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "compad",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "metatool",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        }
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 25,
+        "pdf_page": 29,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "hacker": {
+      "credits": 100,
+      "items": [
+        {
+          "item": "laser-pistol",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "secure-clothing",
+          "quantity": 1,
+          "location": "readied",
+          "bundled": false
+        },
+        {
+          "item": "postech-toolkit",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "spare-parts",
+          "quantity": 3,
+          "location": "stowed",
+          "bundled": true
+        },
+        {
+          "item": "cell-a",
+          "quantity": 2,
+          "location": "stowed",
+          "bundled": true
+        },
+        {
+          "item": "dataslab",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "metatool",
+          "quantity": 1,
+          "location": "stowed",
+          "bundled": false
+        },
+        {
+          "item": "line-shunt",
+          "quantity": 2,
+          "location": "stowed",
+          "bundled": false
+        }
+      ],
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 25,
+        "pdf_page": 29,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    }
+  },
+  "techniques": {
+    "mastered-succor": {
+      "discipline": "biopsionics",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 32,
+        "pdf_page": 36,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "organic-purification-protocols": {
+      "discipline": "biopsionics",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 32,
+        "pdf_page": 36,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "remote-repair": {
+      "discipline": "biopsionics",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 32,
+        "pdf_page": 36,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "cloak-powers": {
+      "discipline": "metapsionics",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 34,
+        "pdf_page": 38,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "mindtracing": {
+      "discipline": "metapsionics",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 34,
+        "pdf_page": 38,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "synthetic-adaptation": {
+      "discipline": "metapsionics",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 34,
+        "pdf_page": 38,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "intuitive-response": {
+      "discipline": "precognition",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 36,
+        "pdf_page": 40,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "sense-the-need": {
+      "discipline": "precognition",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 37,
+        "pdf_page": 41,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "terminal-reflection": {
+      "discipline": "precognition",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 37,
+        "pdf_page": 41,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "kinetic-transversal": {
+      "discipline": "telekinesis",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 38,
+        "pdf_page": 42,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "pressure-field": {
+      "discipline": "telekinesis",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 38,
+        "pdf_page": 42,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "telekinetic-armory": {
+      "discipline": "telekinesis",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 38,
+        "pdf_page": 42,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "facile-mind": {
+      "discipline": "telepathy",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 40,
+        "pdf_page": 44,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "transmit-thought": {
+      "discipline": "telepathy",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 41,
+        "pdf_page": 45,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "proficient-apportation": {
+      "discipline": "teleportation",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 42,
+        "pdf_page": 46,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "spatial-awareness": {
+      "discipline": "teleportation",
+      "level": 1,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 42,
+        "pdf_page": 46,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "invincible-stand": {
+      "discipline": "biopsionics",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 32,
+        "pdf_page": 36,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "major-organ-restoration": {
+      "discipline": "biopsionics",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 32,
+        "pdf_page": 36,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "tissue-integrity-field": {
+      "discipline": "biopsionics",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 33,
+        "pdf_page": 37,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "accelerated-succor": {
+      "discipline": "biopsionics",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 33,
+        "pdf_page": 37,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "metamorph": {
+      "discipline": "biopsionics",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 33,
+        "pdf_page": 37,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "teratic-overload": {
+      "discipline": "biopsionics",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 33,
+        "pdf_page": 37,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "holistic-optimization-patterning": {
+      "discipline": "biopsionics",
+      "level": 4,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 33,
+        "pdf_page": 37,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "quintessential-reconstruction": {
+      "discipline": "biopsionics",
+      "level": 4,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 33,
+        "pdf_page": 37,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "neural-trap": {
+      "discipline": "metapsionics",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 34,
+        "pdf_page": 38,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "psychic-static": {
+      "discipline": "metapsionics",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 35,
+        "pdf_page": 39,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "suspended-manifestation": {
+      "discipline": "metapsionics",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 35,
+        "pdf_page": 39,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "concert-of-minds": {
+      "discipline": "metapsionics",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 35,
+        "pdf_page": 39,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "metadimensional-friction": {
+      "discipline": "metapsionics",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 35,
+        "pdf_page": 39,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "psychic-tutelage": {
+      "discipline": "metapsionics",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 35,
+        "pdf_page": 39,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "surge-momentum": {
+      "discipline": "metapsionics",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 35,
+        "pdf_page": 39,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "alternate-outcome": {
+      "discipline": "precognition",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 37,
+        "pdf_page": 41,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "destinys-shield": {
+      "discipline": "precognition",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 37,
+        "pdf_page": 41,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "anguished-vision": {
+      "discipline": "precognition",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 37,
+        "pdf_page": 41,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "cursed-luck": {
+      "discipline": "precognition",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 37,
+        "pdf_page": 41,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "forced-outcome": {
+      "discipline": "precognition",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 37,
+        "pdf_page": 41,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "not-my-time": {
+      "discipline": "precognition",
+      "level": 4,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 37,
+        "pdf_page": 41,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "prophecy": {
+      "discipline": "precognition",
+      "level": 4,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 37,
+        "pdf_page": 41,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "impact-sump": {
+      "discipline": "telekinesis",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 38,
+        "pdf_page": 42,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "slip-field": {
+      "discipline": "telekinesis",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 38,
+        "pdf_page": 42,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "telekinetic-expertise": {
+      "discipline": "telekinesis",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 39,
+        "pdf_page": 43,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "thermokinesis": {
+      "discipline": "telekinesis",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 39,
+        "pdf_page": 43,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "tangible-force-construct": {
+      "discipline": "telekinesis",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 39,
+        "pdf_page": 43,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "telekinetic-ram": {
+      "discipline": "telekinesis",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 39,
+        "pdf_page": 43,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "reactive-telekinesis": {
+      "discipline": "telekinesis",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 39,
+        "pdf_page": 43,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "force-puppetry": {
+      "discipline": "telekinesis",
+      "level": 4,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 39,
+        "pdf_page": 43,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "telekinetic-flight": {
+      "discipline": "telekinesis",
+      "level": 4,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 39,
+        "pdf_page": 43,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "far-thought": {
+      "discipline": "telepathy",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 41,
+        "pdf_page": 45,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "suppress-cognition": {
+      "discipline": "telepathy",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 41,
+        "pdf_page": 45,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "reflex-response": {
+      "discipline": "telepathy",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 41,
+        "pdf_page": 45,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "telepathic-assault": {
+      "discipline": "telepathy",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 41,
+        "pdf_page": 45,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "memory-editing": {
+      "discipline": "telepathy",
+      "level": 4,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 41,
+        "pdf_page": 45,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "unity-of-thought": {
+      "discipline": "telepathy",
+      "level": 4,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 41,
+        "pdf_page": 45,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "burdened-apportation": {
+      "discipline": "teleportation",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 43,
+        "pdf_page": 47,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "perceptive-dislocation": {
+      "discipline": "teleportation",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 43,
+        "pdf_page": 47,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "spatial-synchrony-mandala": {
+      "discipline": "teleportation",
+      "level": 2,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 43,
+        "pdf_page": 47,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "effortless-apportation": {
+      "discipline": "teleportation",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 43,
+        "pdf_page": 47,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "stutterjump": {
+      "discipline": "teleportation",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 43,
+        "pdf_page": 47,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "rift-reduplication": {
+      "discipline": "teleportation",
+      "level": 3,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 43,
+        "pdf_page": 47,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "deep-intrusion": {
+      "discipline": "teleportation",
+      "level": 4,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 43,
+        "pdf_page": 47,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    },
+    "offensive-apportation": {
+      "discipline": "teleportation",
+      "level": 4,
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 43,
+        "pdf_page": 47,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    }
+  },
+  "xp": [
+    0,
+    3,
+    6,
+    12,
+    18,
+    27,
+    39,
+    54,
+    72,
+    93
+  ],
+  "source": {
+    "title": "Stars Without Number: Revised Edition, Free Edition",
+    "author": "Kevin Crawford",
+    "printed_page": 4,
+    "pdf_page": 8,
+    "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+    "treatment": "Original mechanical encoding; no copied descriptive prose",
+    "rights": "Independent software implementation; source PDF not redistributed",
+    "ship": "engineering-runtime"
+  },
+  "sources": {
+    "attributes": {
+      "title": "Stars Without Number: Revised Edition, Free Edition",
+      "author": "Kevin Crawford",
+      "printed_page": 6,
+      "pdf_page": 10,
+      "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+      "treatment": "Original mechanical encoding; no copied descriptive prose",
+      "rights": "Independent software implementation; source PDF not redistributed",
+      "ship": "engineering-runtime"
+    },
+    "skills": {
+      "title": "Stars Without Number: Revised Edition, Free Edition",
+      "author": "Kevin Crawford",
+      "printed_page": 8,
+      "pdf_page": 12,
+      "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+      "treatment": "Original mechanical encoding; no copied descriptive prose",
+      "rights": "Independent software implementation; source PDF not redistributed",
+      "ship": "engineering-runtime"
+    },
+    "classes": [
+      {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 17,
+        "pdf_page": 21,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      },
+      {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 18,
+        "pdf_page": 22,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    ],
+    "xp": {
+      "title": "Stars Without Number: Revised Edition, Free Edition",
+      "author": "Kevin Crawford",
+      "printed_page": 56,
+      "pdf_page": 60,
+      "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+      "treatment": "Original mechanical encoding; no copied descriptive prose",
+      "rights": "Independent software implementation; source PDF not redistributed",
+      "ship": "engineering-runtime"
+    },
+    "advancement": {
+      "title": "Stars Without Number: Revised Edition, Free Edition",
+      "author": "Kevin Crawford",
+      "printed_page": 57,
+      "pdf_page": 61,
+      "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+      "treatment": "Original mechanical encoding; no copied descriptive prose",
+      "rights": "Independent software implementation; source PDF not redistributed",
+      "ship": "engineering-runtime"
+    },
+    "load": {
+      "title": "Stars Without Number: Revised Edition, Free Edition",
+      "author": "Kevin Crawford",
+      "printed_page": 61,
+      "pdf_page": 65,
+      "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+      "treatment": "Original mechanical encoding; no copied descriptive prose",
+      "rights": "Independent software implementation; source PDF not redistributed",
+      "ship": "engineering-runtime"
+    },
+    "focus_classification": {
+      "basis": "Explicit default GM adjudication of combat/noncombat categories; suitability is recorded per bonus grant",
+      "source": {
+        "title": "Stars Without Number: Revised Edition, Free Edition",
+        "author": "Kevin Crawford",
+        "printed_page": 4,
+        "pdf_page": 8,
+        "source_sha256": "22ef6826a5b350d66888eef386b3c7f8bf02f091c18183a241e52c3cf2f44a3f",
+        "treatment": "Original mechanical encoding; no copied descriptive prose",
+        "rights": "Independent software implementation; source PDF not redistributed",
+        "ship": "engineering-runtime"
+      }
+    }
+  }
+}

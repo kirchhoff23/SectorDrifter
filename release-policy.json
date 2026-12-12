@@ -1,0 +1,431 @@
+{
+  "name": "sectordrifter",
+  "version": "0.1.0-rc.1",
+  "status": "release-candidate",
+  "files": [
+    ".codex-plugin/plugin.json",
+    "CONTENT_LICENSES.md",
+    "CREDITS.md",
+    "LICENSE",
+    "NOTICE.md",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "SUPPORT.md",
+    "TERMS.md",
+    "assets/sectordrifter-icon.png",
+    "assets/sectordrifter-icon.svg",
+    "docs/OPEN_COVERAGE.md",
+    "docs/install-and-play.md",
+    "docs/swn-campaign-intelligence.md",
+    "docs/swn-character-reference.md",
+    "docs/swn-characters.md",
+    "docs/swn-foundation.md",
+    "docs/swn-ground-play.md",
+    "docs/swn-ground-preview.md",
+    "docs/swn-reliability.md",
+    "docs/swn-space.md",
+    "plugin.json",
+    "release-policy.json",
+    "scripts/campaign_memory.py",
+    "scripts/campaign_save.py",
+    "scripts/game_state.py",
+    "scripts/swn/__init__.py",
+    "scripts/swn/character-data.json",
+    "scripts/swn/character_commands.py",
+    "scripts/swn/characters.py",
+    "scripts/swn/checks.py",
+    "scripts/swn/faction_hooks.py",
+    "scripts/swn/factions.py",
+    "scripts/swn/ground.py",
+    "scripts/swn/play.py",
+    "scripts/swn/portable.py",
+    "scripts/swn/powers.py",
+    "scripts/swn/sectors.py",
+    "scripts/swn/ship_combat.py",
+    "scripts/swn/ships.py",
+    "scripts/swn/space-data.json",
+    "scripts/swn/space.py",
+    "scripts/swn/state.py",
+    "scripts/swn/storage.py",
+    "scripts/swn/story.py",
+    "scripts/swn/views.py",
+    "scripts/swn_campaign.py",
+    "skills/sectordrifter/SKILL.md",
+    "skills/sectordrifter/agents/openai.yaml",
+    "templates/swn-character-spec.json",
+    "templates/swn-start.json"
+  ],
+  "content": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "CONTENT_LICENSES.md",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "CREDITS.md",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "LICENSE",
+      "origin": "Questforge 1.3.1 MIT software, retained/adapted",
+      "rights_basis": "Upstream MIT declaration; complete original copyright retained",
+      "attribution": "LICENSE; CREDITS.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "NOTICE.md",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "PRIVACY.md",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "README.md",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "SECURITY.md",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "SUPPORT.md",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "TERMS.md",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "assets/sectordrifter-icon.png",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "assets/sectordrifter-icon.svg",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "docs/OPEN_COVERAGE.md",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "docs/install-and-play.md",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "docs/swn-campaign-intelligence.md",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "docs/swn-character-reference.md",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "docs/swn-characters.md",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "docs/swn-foundation.md",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "docs/swn-ground-play.md",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "docs/swn-ground-preview.md",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "docs/swn-reliability.md",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "docs/swn-space.md",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "plugin.json",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "release-policy.json",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/campaign_memory.py",
+      "origin": "Questforge 1.3.1 MIT software, retained/adapted",
+      "rights_basis": "Upstream MIT declaration; complete original copyright retained",
+      "attribution": "LICENSE; CREDITS.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/campaign_save.py",
+      "origin": "Questforge 1.3.1 MIT software, retained/adapted",
+      "rights_basis": "Upstream MIT declaration; complete original copyright retained",
+      "attribution": "LICENSE; CREDITS.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/game_state.py",
+      "origin": "Questforge 1.3.1 MIT software, retained/adapted",
+      "rights_basis": "Upstream MIT declaration; complete original copyright retained",
+      "attribution": "LICENSE; CREDITS.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/__init__.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/character-data.json",
+      "origin": "Independent encoding of sourced Free Edition mechanical values/identifiers",
+      "rights_basis": "Independent implementation; edition/page/hash provenance; no source-content MIT grant asserted; public corpus/channel review open",
+      "attribution": "Per-record source metadata; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/character_commands.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/characters.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/checks.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/faction_hooks.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/factions.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/ground.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/play.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/portable.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/powers.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/sectors.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/ship_combat.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/ships.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/space-data.json",
+      "origin": "Independent encoding of sourced Free Edition mechanical values/identifiers",
+      "rights_basis": "Independent implementation; edition/page/hash provenance; no source-content MIT grant asserted; public corpus/channel review open",
+      "attribution": "Per-record source metadata; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/space.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/state.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/storage.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/story.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn/views.py",
+      "origin": "Original SWN implementation/reference",
+      "rights_basis": "Original software/prose under MIT; source rules/names retain their rights",
+      "attribution": "LICENSE; CREDITS.md; source edition/page/hash references",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "scripts/swn_campaign.py",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "skills/sectordrifter/SKILL.md",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "skills/sectordrifter/agents/openai.yaml",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "templates/swn-character-spec.json",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    },
+    {
+      "path": "templates/swn-start.json",
+      "origin": "Original SectorDrifter adaptation, policy, fixture or code-drawn asset",
+      "rights_basis": "MIT original software/docs/assets; third-party source rights excluded",
+      "attribution": "LICENSE; CREDITS.md; CONTENT_LICENSES.md",
+      "decision": "ship-local-review-candidate"
+    }
+  ],
+  "public_gates": [
+    "verify public policy endpoints after the source commit",
+    "verify OpenAI submitting identity/access and actual metadata/skill checks",
+    "final artifact and publication authorization"
+  ],
+  "publisher": "Sector Drifter"
+}

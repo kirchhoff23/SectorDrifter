@@ -1,0 +1,20 @@
+{
+  "name": "sectordrifter-local",
+  "interface": {
+    "displayName": "SectorDrifter Local"
+  },
+  "plugins": [
+    {
+      "name": "sectordrifter",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Entertainment"
+    }
+  ]
+}

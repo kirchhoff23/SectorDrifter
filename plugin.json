@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sectordrifter",
+  "version": "0.1.0-rc.1",
+  "description": "Solo science-fiction campaigns with independently implemented SWN Revised Free Edition mechanics and validated local saves.",
+  "license": "MIT",
+  "keywords": [
+    "solo-rpg",
+    "science-fiction",
+    "swn-compatible",
+    "local-saves"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "SectorDrifter",
+        "shortDescription": "Solo science-fiction sandbox campaigns",
+        "longDescription": "Explore a science-fiction sandbox with supported SWN Revised Free Edition character, ground, space and faction mechanics, transparent injected dice and recoverable local campaigns. A writable local Python environment is required for validated mechanics. Private ZIP saves support continuation. Cloud providers and unrestricted GM narration are not certified. Unofficial independent adaptation; see Credits and coverage.",
+        "category": "Entertainment",
+        "capabilities": [
+          "Interactive",
+          "Read",
+          "Write",
+          "Campaign Memory"
+        ],
+        "defaultPrompt": [
+          "Use SectorDrifter to create a quick solo science-fiction hero and begin.",
+          "Use SectorDrifter to resume my private campaign ZIP."
+        ],
+        "brandColor": "#49C6CF",
+        "composerIcon": "./assets/sectordrifter-icon.png",
+        "logo": "./assets/sectordrifter-icon.png",
+        "developerName": "Sector Drifter",
+        "websiteURL": "https://github.com/kirchhoff23/SectorDrifter",
+        "supportURL": "https://github.com/kirchhoff23/SectorDrifter/blob/main/SUPPORT.md",
+        "privacyPolicyURL": "https://github.com/kirchhoff23/SectorDrifter/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/kirchhoff23/SectorDrifter/blob/main/TERMS.md"
+      }
+    }
+  },
+  "author": {
+    "name": "Sector Drifter",
+    "email": "sectordrifter.support@gmail.com",
+    "url": "https://github.com/kirchhoff23/SectorDrifter"
+  },
+  "homepage": "https://github.com/kirchhoff23/SectorDrifter",
+  "repository": "https://github.com/kirchhoff23/SectorDrifter"
+}
